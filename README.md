@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  Currently shipping <a href="https://github.com/Hun-Bot2/ALDY"><b>ALDY</b></a>, fine-tuning small LLMs for Korean (<a href="https://github.com/Hun-Bot2/K-TIDE"><b>K-TIDE</b></a>),
-  and connecting AI chats to local workspaces with MCP (<a href="https://github.com/Hun-Bot2/Orven"><b>Orven</b></a>).
+  Currently shipping <a href="https://github.com/Hun-Bot2/ALDY"><b>ALDY</b></a> and <a href="https://github.com/Hun-Bot2/smart-korean-grammar-assistant"><b>BKGA</b></a>,
+  running <a href="https://dbxriqavf2brt.cloudfront.net/"><b>Autocage Observer</b></a> for my lab, and fine-tuning small LLMs for Korean (<a href="https://github.com/Hun-Bot2/K-TIDE"><b>K-TIDE</b></a>).
 </p>
 
 <p align="center"><i>“My best ideas come from my daily walks.”</i><br/>
@@ -39,18 +39,25 @@ I build practical AI products from problems I run into myself, and take them all
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/Hun-Bot2/K-TIDE">K-TIDE</a></b> · Korean Instruction Tuning<br/>
-      Fine-tuned Qwen2.5-1.5B-Instruct to answer Korean NLP/ML questions in 40 words or fewer. Correct answers on unseen questions: <b>4% → 56%</b>.<br/><br/>
-      <sub><code>Python</code> <code>Hugging Face</code> <code>RunPod</code> <code>LLM-as-judge</code></sub>
+      <b><a href="https://dbxriqavf2brt.cloudfront.net/">Autocage Observer</a></b> · SKKU SNL Lab Platform<br/>
+      Web platform I built and run for watching and reviewing mouse behavior experiments in our lab. In use since Sep 2026 with <b>2 cages of live mice</b> and <b>3&#8288;–&#8288;4&nbsp;researchers</b>.<br/>
+      <a href="https://dbxriqavf2brt.cloudfront.net/">Try the read-only guest mode ↗</a><br/>
+      <sub><code>React</code> <code>FastAPI</code> <code>AWS Lambda</code> <code>CloudFront</code> <code>SAM</code></sub>
     </td>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/Hun-Bot2/Orven">Orven</a></b> · MCP Workspace Hub<br/>
-      Local-first desktop hub that connects AI chats to your repositories through 14 MCP tools. Every permission starts denied and every edit needs your approval.<br/><br/>
-      <sub><code>Rust</code> <code>Tauri 2</code> <code>React</code> <code>TypeScript</code> <code>MCP</code></sub>
+      <b><a href="https://sentenscope.hun-bot.dev/">SentenScope</a></b> · SKKU InfoVis Term Project<br/>
+      Interactive visualization that links news articles to Korean criminal rulings and shows, for each defendant, how the appeal court changed the sentence and the reasons the court gave, traced back to the ruling text.<br/>
+      <a href="https://sentenscope.hun-bot.dev/">Open the live demo ↗</a><br/>
+      <sub><code>D3.js</code> <code>TypeScript</code> <code>Vite</code> <code>Cloudflare</code></sub>
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Hun-Bot2/K-TIDE">K-TIDE</a></b> · Korean Instruction Tuning<br/>
+      Fine-tuned Qwen2.5-1.5B-Instruct to answer Korean NLP/ML questions in 40 words or fewer. Correct answers on unseen questions: <b>4% → 56%</b>.<br/>
+      <sub><code>Python</code> <code>Hugging Face</code> <code>RunPod</code> <code>LLM-as-judge</code></sub>
+    </td>
+    <td width="50%" valign="top">
       <b><a href="https://hun-bot.dev/ko/">hun-bot.dev</a></b> · Personal Research Notebook<br/>
       Writing, paper notes, reading and a tool library. Korean first, translated to Japanese and English by a local LLM pipeline.<br/>
       <sub><code>Astro 5</code> <code>MDX</code> <code>Vercel</code> <code>Pagefind</code></sub>
@@ -58,35 +65,7 @@ I build practical AI products from problems I run into myself, and take them all
   </tr>
 </table>
 
-<sub>Also in progress (private for now): a personal learning orchestrator, a local LLM translation pipeline, and ALDY's research backend.</sub>
-
-## Latest
-
-<table><tr><td valign="top" width="40%">
-
-#### Recent releases
-<!-- releases starts -->
-- [ALDY v0.1.3](https://github.com/Hun-Bot2/ALDY/releases/tag/v0.1.3) <sub>2026-12-14</sub>
-- [BKGA v1.1.2](https://github.com/Hun-Bot2/smart-korean-grammar-assistant/releases/tag/v1.1.2) <sub>2026-12-12</sub>
-<!-- releases ends -->
-
-More on [GitHub](https://github.com/Hun-Bot2?tab=repositories)
-</td><td valign="top" width="60%">
-
-#### On my blog
-<!-- blog starts -->
-- [Rethinking skills and prompts for GPT-6 Astra — 1편](https://hun-bot.dev/ko/blog/study/astra/) <sub>2026-11-17</sub>
-- [Autocage Workstation 구축기 01](https://hun-bot.dev/ko/blog/devlog/local_llm/snl_llm_01/) <sub>2026-10-08</sub>
-- [Secure Boot와 NVIDIA 드라이버](https://hun-bot.dev/ko/blog/study/linux/secure-boot/) <sub>2026-10-08</sub>
-- [HRD, HRM 01](https://hun-bot.dev/ko/blog/personal_log/hrd01/) <sub>2026-10-02</sub>
-- [HRD, HRM 02](https://hun-bot.dev/ko/blog/personal_log/hrd02/) <sub>2026-10-02</sub>
-<!-- blog ends -->
-
-More on [hun-bot.dev](https://hun-bot.dev/ko/)
-</td></tr></table>
-
-<sub>These two lists are updated daily by a GitHub Action.</sub>
-
+<sub>Also in progress: <a href="https://github.com/Hun-Bot2/Orven">Orven</a> (an MCP hub connecting AI chats to local repositories), plus a personal learning orchestrator and a local LLM translation pipeline (private for now).</sub>
 
 ## Toolbox
 
