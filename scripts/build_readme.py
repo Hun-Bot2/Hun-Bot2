@@ -18,6 +18,8 @@ import xml.etree.ElementTree as ET
 USER = "Hun-Bot2"
 FEED_URL = "https://hun-bot.dev/ko/rss.xml"
 LIMIT = 5
+# Shorter display names for repositories with long names.
+DISPLAY_NAMES = {"smart-korean-grammar-assistant": "BKGA"}
 README = pathlib.Path(__file__).resolve().parent.parent / "README.md"
 
 RELEASES_QUERY = """
@@ -55,7 +57,7 @@ def fetch_releases(token):
                 continue
             releases.append(
                 {
-                    "repo": repo["name"],
+                    "repo": DISPLAY_NAMES.get(repo["name"], repo["name"]),
                     "tag": rel["tagName"],
                     "url": rel["url"],
                     "date": rel["publishedAt"][:10],
@@ -102,7 +104,7 @@ def replace_block(content, marker, lines):
     )
     if not pattern.search(content):
         raise ValueError(f"marker '{marker}' not found in README")
-    block = "\n" + "\n\n".join(lines) + "\n"
+    block = "\n" + "\n".join(f"- {line}" for line in lines) + "\n"
     return pattern.sub(lambda m: m.group(1) + block + m.group(2), content)
 
 
@@ -115,7 +117,7 @@ def main():
         content = replace_block(
             content,
             "releases",
-            [f"[{r['repo']} {r['tag']}]({r['url']}) - {r['date']}" for r in releases],
+            [f"[{r['repo']} {r['tag']}]({r['url']}) <sub>{r['date']}</sub>" for r in releases],
         )
     else:
         print("GITHUB_TOKEN not set; skipping releases")
@@ -124,7 +126,7 @@ def main():
     content = replace_block(
         content,
         "blog",
-        [f"[{md_escape(p['title'])}]({p['url']}) - {p['date']}" for p in posts],
+        [f"[{md_escape(p['title'])}]({p['url']}) <sub>{p['date']}</sub>" for p in posts],
     )
 
     README.write_text(content, encoding="utf-8")
