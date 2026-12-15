@@ -3,13 +3,11 @@
 </div>
 
 <p align="center">
-  <samp>
-    <a href="https://hun-bot.dev/ko/">blog</a> ·
-    <a href="https://hun-bot.dev/ko/research/">papers</a> ·
-    <a href="https://github.com/Hun-Bot2/ALDY/releases">ALDY download</a> ·
-    <a href="https://marketplace.visualstudio.com/items?itemName=Hun-Bot.bareun-korean-grammar-assistant">VS Code extension</a> ·
-    <a href="https://www.linkedin.com/in/hunbot-dev/">linkedin</a>
-  </samp>
+  <a href="https://hun-bot.dev/ko/"><b>Blog</b></a> &nbsp;·&nbsp;
+  <a href="https://hun-bot.dev/ko/research/"><b>Papers</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Hun-Bot2/ALDY/releases"><b>ALDY Download</b></a> &nbsp;·&nbsp;
+  <a href="https://marketplace.visualstudio.com/items?itemName=Hun-Bot.bareun-korean-grammar-assistant"><b>VS Code Extension</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/hunbot-dev/"><b>LinkedIn</b></a>
 </p>
 
 <p align="center">
@@ -20,7 +18,7 @@
 <p align="center"><i>“My best ideas come from my daily walks.”</i><br/>
 I build practical AI products from problems I run into myself, and take them all the way to something you can install.</p>
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table>
   <tr>
@@ -53,7 +51,7 @@ I build practical AI products from problems I run into myself, and take them all
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <b><a href="https://hun-bot.dev/ko/">hun-bot.dev</a></b> · Personal Research Notebook · <a href="https://github.com/Hun-Bot2/hunbot.dev"><sub>source</sub></a><br/>
+      <b><a href="https://hun-bot.dev/ko/">hun-bot.dev</a></b> · Personal Research Notebook<br/>
       Writing, paper notes, reading and a tool library. Korean first, translated to Japanese and English by a local LLM pipeline.<br/>
       <sub><code>Astro 5</code> <code>MDX</code> <code>Vercel</code> <code>Pagefind</code></sub>
     </td>
@@ -62,7 +60,7 @@ I build practical AI products from problems I run into myself, and take them all
 
 <sub>Also in progress (private for now): a personal learning orchestrator, a local LLM translation pipeline, and ALDY's research backend.</sub>
 
-## 🆕 Latest
+## Latest
 
 <table><tr><td valign="top" width="40%">
 
@@ -90,13 +88,13 @@ More on [hun-bot.dev](https://hun-bot.dev/ko/)
 <sub>These two lists are updated daily by a GitHub Action.</sub>
 
 
-## 🧰 Toolbox
+## Toolbox
 
 <p align="center">
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/> <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/> <img src="https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white"/> <img src="https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white"/> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/VS%20Code%20API-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/> <img src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square"/> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/> <img src="https://img.shields.io/badge/MCP-191919?style=flat-square&logo=anthropic&logoColor=white"/> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/> <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white"/> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/> <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white"/> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
 </p>
 
-## 📈 Contributions
+## Contributions
 
 <p align="center">
 <picture>
